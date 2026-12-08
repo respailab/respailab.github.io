@@ -1513,9 +1513,6 @@ a.close.disabled {
 .rounded {
   border-radius: 0.25rem !important;
 }
-.rounded-circle {
-  border-radius: 50% !important;
-}
 .clearfix::after {
   display: block;
   clear: both;
@@ -1528,9 +1525,6 @@ a.close.disabled {
 .flex-nowrap {
   -ms-flex-wrap: nowrap !important;
   flex-wrap: nowrap !important;
-}
-.float-left {
-  float: left !important;
 }
 .position-static {
   position: static !important;
