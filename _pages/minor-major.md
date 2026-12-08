@@ -105,7 +105,7 @@ nav_order: 6
 
 <table>
   <tr><th>Learn</th><th>Prove it</th></tr>
-  <tr><td><strong>How an LLM works</strong><br><a href="https://karpathy.ai/zero-to-hero.html">Zero to Hero</a> and our <a href="{{ '/llm-101.respailab.github.io/' | relative_url }}">LLM course</a></td><td>Train a small GPT you wrote and explain each part</td></tr>
+  <tr><td><strong>How an LLM works</strong><br><a href="https://karpathy.ai/zero-to-hero.html">Zero to Hero</a></td><td>Train a small GPT you wrote and explain each part</td></tr>
   <tr><td><strong>Fine-tuning</strong><br><a href="https://arxiv.org/abs/2106.09685">LoRA paper</a></td><td>Fine-tune an open model and test it on data it has not seen</td></tr>
   <tr><td><strong>Reinforcement learning</strong><br><a href="http://incompleteideas.net/book/the-book-2nd.html">Sutton and Barto</a>, <a href="https://spinningup.openai.com">Spinning Up</a></td><td>Write a policy-gradient agent and show learning over several seeds</td></tr>
   <tr><td><strong>RLHF and post-training</strong><br><a href="https://rlhfbook.com/">RLHF Book</a>, <a href="https://arxiv.org/abs/2305.18290">DPO paper</a></td><td>Run DPO on a small model and find one way it goes wrong</td></tr>
