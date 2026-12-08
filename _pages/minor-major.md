@@ -32,6 +32,11 @@ nav_order: 6
 .mm-ladder li:nth-child(4) { border-left-color: var(--global-divider-color); }
 .mm-cta { display: inline-block; border: 2px solid var(--global-theme-color); border-radius: 8px; padding: .6rem 1.2rem; font-weight: 700; margin: .5rem .5rem .5rem 0; }
 .mm-two ul { margin: .35rem 0 0; padding-left: 1.2rem; }
+.mm a.mm-play { display: block; text-align: center; background: var(--global-theme-color); color: var(--global-bg-color); border-radius: 18px; padding: 2rem 1.25rem; margin: 2rem 0; text-decoration: none; box-shadow: 0 10px 30px color-mix(in srgb, var(--global-theme-color) 35%, transparent); }
+.mm a.mm-play:hover, .mm a.mm-play:focus-visible { color: var(--global-bg-color); text-decoration: none; filter: brightness(1.1); outline: 3px solid var(--global-text-color); outline-offset: 3px; }
+.mm-play span, .mm-play b { display: block; color: var(--global-bg-color); }
+.mm-play span { font-size: 1.15rem; font-weight: 700; }
+.mm-play b { font-size: clamp(2rem, 7vw, 3.4rem); line-height: 1.1; margin: .5rem 0; font-weight: 900; }
 </style>
 
 <div class="mm">
@@ -39,6 +44,8 @@ nav_order: 6
 <p class="mm-lead">This is not an easy grade. It is a semester of learning modern AI properly and contributing something real.</p>
 
 <p>I give you the problem. You build your base in large language models and reinforcement learning, show progress every week, and produce a result or a dataset that did not exist before.</p>
+
+<a class="mm-play" href="{{ '/fit-test/' | relative_url }}"><span>Before you apply, check for yourself whether this is for you</span><b>&#9654; Play the game</b><span>Survive the semester: 10 minutes, alone or with your team</span></a>
 
 <h2>Before anything else: is this for you?</h2>
 
