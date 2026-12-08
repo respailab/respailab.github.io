@@ -1,0 +1,12 @@
+<div class="st-grid">
+{% for p in include.people %}
+<div class="st-p">
+<h3>{% if p.url != "" %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
+{% if p.now != "" %}<p class="st-now">Now: {{ p.now }}</p>{% endif %}
+{% if p.work != "" %}<p class="st-work">{{ p.work }}</p>{% endif %}
+{% if p.badges.size > 0 or p.preprints > 0 %}<div class="st-row">{% for b in p.badges %}<span{% if b.star %} class="st-star"{% endif %}>{{ b.name }}{% if b.n > 1 %} ×{{ b.n }}{% endif %}</span>{% endfor %}{% if p.preprints > 0 %}<span>{{ p.preprints }} preprint{% if p.preprints > 1 %}s{% endif %}</span>{% endif %}</div>{% endif %}
+{% if p.tags.size > 0 %}<div class="st-row">{% for t in p.tags %}<span class="st-tag">{{ t }}</span>{% endfor %}</div>{% endif %}
+{% if p.papers.size > 0 %}<details><summary>Papers ({{ p.papers.size }})</summary><ul>{% for x in p.papers %}<li>{% if x.url != "" %}<a href="{{ x.url }}" target="_blank" rel="noopener">{{ x.title }}</a>{% else %}{{ x.title }}{% endif %}, {{ x.venue }}</li>{% endfor %}</ul></details>{% endif %}
+</div>
+{% endfor %}
+</div>

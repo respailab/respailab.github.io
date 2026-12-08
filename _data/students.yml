@@ -1,0 +1,941 @@
+# Students & Alumni page. Edit freely. For each person you can add:
+#   now: where they are now
+#   group: current   or   group: alumni   (set it for everyone to split the page in two)
+#   tags: ["Attended AAAI 2026", "University funded"]
+[
+ {
+  "name": "Debdeep Sanyal",
+  "group": "alumni",
+  "url": "https://www.linkedin.com/in/debdeep-sanyal-18264a211/",
+  "now": "Birla AI Labs",
+  "work": "LLM safety and alignment, LLM agents, time series foundation models",
+  "tags": [
+   "COLM scholarship"
+  ],
+  "badges": [
+   {
+    "name": "ICML 2026",
+    "n": 1,
+    "star": true
+   },
+   {
+    "name": "EMNLP 2026 Main",
+    "n": 2,
+    "star": true
+   },
+   {
+    "name": "AAAI 2026",
+    "n": 1,
+    "star": true
+   },
+   {
+    "name": "EMNLP 2025 Main",
+    "n": 1,
+    "star": true
+   },
+   {
+    "name": "EMNLP 2025 Findings",
+    "n": 1,
+    "star": true
+   },
+   {
+    "name": "COLM 2025",
+    "n": 1,
+    "star": false
+   },
+   {
+    "name": "ICML 2026 Workshop",
+    "n": 2,
+    "star": false
+   },
+   {
+    "name": "NeurIPS 2025 Workshop",
+    "n": 1,
+    "star": false
+   }
+  ],
+  "preprints": 1,
+  "papers": [
+   {
+    "title": "The Realignment Problem: When Right becomes Wrong in LLMs",
+    "venue": "ICML 2026",
+    "kind": "main",
+    "star": true,
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2511.02623"
+   },
+   {
+    "title": "OrgAccess: A Benchmark for Role-Based Access Control in Organization Scale LLMs",
+    "venue": "EMNLP 2026 Main",
+    "kind": "main",
+    "star": true,
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2505.19165"
+   },
+   {
+    "title": "Format Collapse in Policy Optimization for LLM Reasoning",
+    "venue": "EMNLP 2026 Main",
+    "kind": "main",
+    "star": true,
+    "year": 2026,
+    "url": "https://aclanthology.org/2026.emnlp-main.1706.pdf"
+   },
+   {
+    "title": "AntiDote: Bi-level Adversarial Training for Tamper-Resistant LLMs",
+    "venue": "AAAI 2026",
+    "kind": "main",
+    "star": true,
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2509.08000"
+   },
+   {
+    "title": "Investigating Pedagogical Teacher and Student LLM Agents: Genetic Adaptation Meets Retrieval Augmented Generation Across Learning Style",
+    "venue": "EMNLP 2025 Main",
+    "kind": "main",
+    "star": true,
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2505.19173"
+   },
+   {
+    "title": "Nine Ways to Break Copyright Law and Why Our LLM Won't: A Fair Use Aligned Generation Framework",
+    "venue": "EMNLP 2025 Findings",
+    "kind": "main",
+    "star": true,
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2505.23788"
+   },
+   {
+    "title": "Agents Are All You Need for LLM Unlearning",
+    "venue": "COLM 2025",
+    "kind": "main",
+    "star": false,
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2502.00406"
+   },
+   {
+    "title": "Mix, Don’t Pick: Why Synthetic Corpus Composition Matters for Time Series Foundation Model Pretraining",
+    "venue": "ICML 2026 Workshop",
+    "kind": "work",
+    "star": false,
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2606.09912"
+   },
+   {
+    "title": "Corpus Composition Matters: Mixing Synthetic and Real Data for Time-Series Foundation Model Pretraining",
+    "venue": "ICML 2026 Workshop",
+    "kind": "work",
+    "star": false,
+    "year": 2026,
+    "url": ""
+   },
+   {
+    "title": "time2time: Causal Intervention in Hidden States to Simulate Rare Events in Time Series Foundation Models",
+    "venue": "NeurIPS 2025 Workshop",
+    "kind": "work",
+    "star": false,
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2509.05801"
+   },
+   {
+    "title": "Confidence is Not Competence",
+    "venue": "Preprint",
+    "kind": "pre",
+    "star": false,
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2510.24772"
+   }
+  ]
+ },
+ {
+  "name": "Ayush Tarun",
+  "group": "alumni",
+  "url": "http://ayushkumartarun.github.io/",
+  "now": "PhD, EPFL",
+  "work": "Machine unlearning, data valuation, safety of LLM agents",
+  "tags": [],
+  "badges": [
+   {
+    "name": "ICML 2026",
+    "n": 1,
+    "star": true
+   },
+   {
+    "name": "KDD 2024",
+    "n": 1,
+    "star": true
+   },
+   {
+    "name": "ICML 2023",
+    "n": 1,
+    "star": true
+   },
+   {
+    "name": "AAAI 2023",
+    "n": 1,
+    "star": true
+   },
+   {
+    "name": "IEEE TNNLS",
+    "n": 1,
+    "star": false
+   },
+   {
+    "name": "IEEE TIFS",
+    "n": 1,
+    "star": false
+   },
+   {
+    "name": "IEEE TAI",
+    "n": 1,
+    "star": false
+   }
+  ],
+  "preprints": 1,
+  "papers": [
+   {
+    "title": "Helpful to a Fault: Measuring Illicit Assistance in Multi-Turn, Multilingual LLM Agents",
+    "venue": "ICML 2026",
+    "kind": "main",
+    "star": true,
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2602.16346"
+   },
+   {
+    "title": "EcoVal: An Efficient Data Valuation Framework for Machine Learning",
+    "venue": "KDD 2024",
+    "kind": "main",
+    "star": true,
+    "year": 2024,
+    "url": "https://arxiv.org/pdf/2402.09288"
+   },
+   {
+    "title": "Deep Regression Unlearning",
+    "venue": "ICML 2023",
+    "kind": "main",
+    "star": true,
+    "year": 2023,
+    "url": "https://proceedings.mlr.press/v202/tarun23a.html"
+   },
+   {
+    "title": "Can Bad Teaching Induce Forgetting? Unlearning in Deep Networks Using an Incompetent Teacher",
+    "venue": "AAAI 2023",
+    "kind": "main",
+    "star": true,
+    "year": 2023,
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/25879"
+   },
+   {
+    "title": "Fast yet effective machine unlearning",
+    "venue": "IEEE TNNLS",
+    "kind": "main",
+    "star": false,
+    "year": 2023,
+    "url": "https://arxiv.org/pdf/2111.08947.pdf"
+   },
+   {
+    "title": "Zero-Shot Machine Unlearning",
+    "venue": "IEEE TIFS",
+    "kind": "main",
+    "star": false,
+    "year": 2023,
+    "url": "https://arxiv.org/pdf/2201.05629.pdf"
+   },
+   {
+    "title": "A universal metric for robust evaluation of synthetic tabular data",
+    "venue": "IEEE TAI",
+    "kind": "main",
+    "star": false,
+    "year": 2023,
+    "url": ""
+   },
+   {
+    "title": "A Unified Framework for Continual Learning and Machine Unlearning",
+    "venue": "Preprint",
+    "kind": "pre",
+    "star": false,
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2408.11374"
+   }
+  ]
+ },
+ {
+  "name": "Vikram Chundawat",
+  "group": "alumni",
+  "url": "https://www.linkedin.com/in/vikram2000b/",
+  "now": "CTO, SagePilot",
+  "work": "Machine unlearning, data valuation, synthetic data evaluation",
+  "tags": [],
+  "badges": [
+   {
+    "name": "KDD 2024",
+    "n": 1,
+    "star": true
+   },
+   {
+    "name": "ICML 2023",
+    "n": 1,
+    "star": true
+   },
+   {
+    "name": "AAAI 2023",
+    "n": 1,
+    "star": true
+   },
+   {
+    "name": "IEEE TNNLS",
+    "n": 1,
+    "star": false
+   },
+   {
+    "name": "IEEE TIFS",
+    "n": 1,
+    "star": false
+   },
+   {
+    "name": "IEEE TAI",
+    "n": 1,
+    "star": false
+   }
+  ],
+  "preprints": 3,
+  "papers": [
+   {
+    "title": "EcoVal: An Efficient Data Valuation Framework for Machine Learning",
+    "venue": "KDD 2024",
+    "kind": "main",
+    "star": true,
+    "year": 2024,
+    "url": "https://arxiv.org/pdf/2402.09288"
+   },
+   {
+    "title": "Deep Regression Unlearning",
+    "venue": "ICML 2023",
+    "kind": "main",
+    "star": true,
+    "year": 2023,
+    "url": "https://proceedings.mlr.press/v202/tarun23a.html"
+   },
+   {
+    "title": "Can Bad Teaching Induce Forgetting? Unlearning in Deep Networks Using an Incompetent Teacher",
+    "venue": "AAAI 2023",
+    "kind": "main",
+    "star": true,
+    "year": 2023,
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/25879"
+   },
+   {
+    "title": "Fast yet effective machine unlearning",
+    "venue": "IEEE TNNLS",
+    "kind": "main",
+    "star": false,
+    "year": 2023,
+    "url": "https://arxiv.org/pdf/2111.08947.pdf"
+   },
+   {
+    "title": "Zero-Shot Machine Unlearning",
+    "venue": "IEEE TIFS",
+    "kind": "main",
+    "star": false,
+    "year": 2023,
+    "url": "https://arxiv.org/pdf/2201.05629.pdf"
+   },
+   {
+    "title": "A universal metric for robust evaluation of synthetic tabular data",
+    "venue": "IEEE TAI",
+    "kind": "main",
+    "star": false,
+    "year": 2023,
+    "url": ""
+   },
+   {
+    "title": "ConDa: Fast Federated Unlearning with Contribution Dampening",
+    "venue": "Preprint",
+    "kind": "pre",
+    "star": false,
+    "year": 2024,
+    "url": "https://api.semanticscholar.org/CorpusID:273186546"
+   },
+   {
+    "title": "Unlearning or Concealment? A Critical Analysis and Evaluation Metrics for Unlearning in Diffusion Models",
+    "venue": "Preprint",
+    "kind": "pre",
+    "star": false,
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2409.05668"
+   },
+   {
+    "title": "A Unified Framework for Continual Learning and Machine Unlearning",
+    "venue": "Preprint",
+    "kind": "pre",
+    "star": false,
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2408.11374"
+   }
+  ]
+ },
+ {
+  "name": "Aakash Sen Sharma",
+  "group": "alumni",
+  "url": "https://aakash.is-a.dev/",
+  "now": "InVideo",
+  "work": "Alignment and training of LLMs, copyright-safe generation, concept erasure in diffusion models",
+  "tags": [],
+  "badges": [
+   {
+    "name": "ICML 2026",
+    "n": 1,
+    "star": true
+   },
+   {
+    "name": "EMNLP 2026 Main",
+    "n": 1,
+    "star": true
+   },
+   {
+    "name": "EMNLP 2025 Findings",
+    "n": 1,
+    "star": true
+   }
+  ],
+  "preprints": 2,
+  "papers": [
+   {
+    "title": "The Realignment Problem: When Right becomes Wrong in LLMs",
+    "venue": "ICML 2026",
+    "kind": "main",
+    "star": true,
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2511.02623"
+   },
+   {
+    "title": "Format Collapse in Policy Optimization for LLM Reasoning",
+    "venue": "EMNLP 2026 Main",
+    "kind": "main",
+    "star": true,
+    "year": 2026,
+    "url": "https://aclanthology.org/2026.emnlp-main.1706.pdf"
+   },
+   {
+    "title": "Nine Ways to Break Copyright Law and Why Our LLM Won't: A Fair Use Aligned Generation Framework",
+    "venue": "EMNLP 2025 Findings",
+    "kind": "main",
+    "star": true,
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2505.23788"
+   },
+   {
+    "title": "Unlearning or Concealment? A Critical Analysis and Evaluation Metrics for Unlearning in Diffusion Models",
+    "venue": "Preprint",
+    "kind": "pre",
+    "star": false,
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2409.05668"
+   },
+   {
+    "title": "Towards Robust Concept Erasure in Diffusion Models: Unlearning Identity, Nudity and Artistic Styles",
+    "venue": "Preprint",
+    "kind": "pre",
+    "star": false,
+    "year": 2024,
+    "url": ""
+   }
+  ]
+ },
+ {
+  "name": "Umakanta Maharana",
+  "group": "alumni",
+  "url": "https://umakantamaharana.github.io/",
+  "now": "",
+  "work": "LLM agents for access control and teaching, clinical reasoning of LLMs",
+  "tags": [],
+  "badges": [
+   {
+    "name": "EMNLP 2026 Main",
+    "n": 1,
+    "star": true
+   },
+   {
+    "name": "EMNLP 2025 Main",
+    "n": 1,
+    "star": true
+   },
+   {
+    "name": "Journal abstract",
+    "n": 1,
+    "star": false
+   }
+  ],
+  "preprints": 3,
+  "papers": [
+   {
+    "title": "OrgAccess: A Benchmark for Role-Based Access Control in Organization Scale LLMs",
+    "venue": "EMNLP 2026 Main",
+    "kind": "main",
+    "star": true,
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2505.19165"
+   },
+   {
+    "title": "Investigating Pedagogical Teacher and Student LLM Agents: Genetic Adaptation Meets Retrieval Augmented Generation Across Learning Style",
+    "venue": "EMNLP 2025 Main",
+    "kind": "main",
+    "star": true,
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2505.19173"
+   },
+   {
+    "title": "Right Diagnoses with the Wrong Justification: Limitations of Current Large-Language Models for Screening of Rheumatoid Arthritis",
+    "venue": "Journal abstract",
+    "kind": "work",
+    "star": false,
+    "year": 2025,
+    "url": ""
+   },
+   {
+    "title": "Right Prediction, Wrong Reasoning: Uncovering LLM Misalignment in RA Disease Diagnosis",
+    "venue": "Preprint",
+    "kind": "pre",
+    "star": false,
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2504.06581"
+   },
+   {
+    "title": "Right Diagnoses but Wrong Reasoning: Current Large-Language Model-based Agentic Frameworks Have Flawed Clinical Reasoning despite High Diagnostic Accuracy",
+    "venue": "Preprint",
+    "kind": "pre",
+    "star": false,
+    "year": 2025,
+    "url": ""
+   },
+   {
+    "title": "Towards Robust Concept Erasure in Diffusion Models: Unlearning Identity, Nudity and Artistic Styles",
+    "venue": "Preprint",
+    "kind": "pre",
+    "star": false,
+    "year": 2024,
+    "url": ""
+   }
+  ]
+ },
+ {
+  "name": "Manodeep Ray",
+  "group": "alumni",
+  "url": "",
+  "now": "",
+  "work": "Realignment, tamper resistance and alignment faking in LLMs",
+  "tags": [
+   "AAAI scholarship"
+  ],
+  "badges": [
+   {
+    "name": "ICML 2026",
+    "n": 1,
+    "star": true
+   },
+   {
+    "name": "AAAI 2026",
+    "n": 1,
+    "star": true
+   }
+  ],
+  "preprints": 1,
+  "papers": [
+   {
+    "title": "The Realignment Problem: When Right becomes Wrong in LLMs",
+    "venue": "ICML 2026",
+    "kind": "main",
+    "star": true,
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2511.02623"
+   },
+   {
+    "title": "AntiDote: Bi-level Adversarial Training for Tamper-Resistant LLMs",
+    "venue": "AAAI 2026",
+    "kind": "main",
+    "star": true,
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2509.08000"
+   },
+   {
+    "title": "Alignment Faking Depends on the Value, Not Just the Model",
+    "venue": "Preprint",
+    "kind": "pre",
+    "star": false,
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.03650"
+   }
+  ]
+ },
+ {
+  "name": "Soham Roy",
+  "group": "alumni",
+  "url": "https://sohambuilds.github.io/",
+  "now": "",
+  "work": "Privacy risks of web agents, copyright protection in image generation",
+  "tags": [
+   "₹1 lakh university funding"
+  ],
+  "badges": [
+   {
+    "name": "EMNLP 2026 Main",
+    "n": 1,
+    "star": true
+   },
+   {
+    "name": "ICCV 2025 Workshop",
+    "n": 1,
+    "star": false
+   }
+  ],
+  "preprints": 0,
+  "papers": [
+   {
+    "title": "“I Strongly Suspect This Website Is a Scam”: Benchmarking PII Leakage and Detection without Defense in Autonomous Web Agents",
+    "venue": "EMNLP 2026 Main",
+    "kind": "main",
+    "star": true,
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2606.00497"
+   },
+   {
+    "title": "Guardians of Generation: Dynamic Inference-Time Copyright Shielding with Adaptive Guidance for AI Image Generation",
+    "venue": "ICCV 2025 Workshop",
+    "kind": "work",
+    "star": false,
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2503.16171"
+   }
+  ]
+ },
+ {
+  "name": "Agniva Maiti",
+  "group": "alumni",
+  "url": "",
+  "now": "",
+  "work": "LLM teaching agents, NLP for low-resource languages",
+  "tags": [],
+  "badges": [
+   {
+    "name": "EMNLP 2025 Main",
+    "n": 1,
+    "star": true
+   }
+  ],
+  "preprints": 1,
+  "papers": [
+   {
+    "title": "Investigating Pedagogical Teacher and Student LLM Agents: Genetic Adaptation Meets Retrieval Augmented Generation Across Learning Style",
+    "venue": "EMNLP 2025 Main",
+    "kind": "main",
+    "star": true,
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2505.19173"
+   },
+   {
+    "title": "NagaNLP: Bootstrapping NLP for Low-Resource Nagamese Creole with Human-in-the-Loop Synthetic Data",
+    "venue": "Preprint",
+    "kind": "pre",
+    "star": false,
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2512.12537"
+   }
+  ]
+ },
+ {
+  "name": "Sarthakbrata Halder",
+  "group": "current",
+  "url": "",
+  "now": "",
+  "work": "Privacy risks of web agents, jailbreaks of LLMs",
+  "tags": [],
+  "badges": [
+   {
+    "name": "EMNLP 2026 Main",
+    "n": 1,
+    "star": true
+   }
+  ],
+  "preprints": 1,
+  "papers": [
+   {
+    "title": "“I Strongly Suspect This Website Is a Scam”: Benchmarking PII Leakage and Detection without Defense in Autonomous Web Agents",
+    "venue": "EMNLP 2026 Main",
+    "kind": "main",
+    "star": true,
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2606.00497"
+   },
+   {
+    "title": "Jailbreak LLMs with Linguistic Style as a Hidden Attack Surface",
+    "venue": "Preprint",
+    "kind": "pre",
+    "star": false,
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.18601"
+   }
+  ]
+ },
+ {
+  "name": "Priyansh Srivastava",
+  "group": "alumni",
+  "url": "https://priyansh-eosin.vercel.app",
+  "now": "",
+  "work": "Copyright-aware generation in LLMs",
+  "tags": [],
+  "badges": [
+   {
+    "name": "EMNLP 2025 Findings",
+    "n": 1,
+    "star": true
+   }
+  ],
+  "preprints": 0,
+  "papers": [
+   {
+    "title": "Nine Ways to Break Copyright Law and Why Our LLM Won't: A Fair Use Aligned Generation Framework",
+    "venue": "EMNLP 2025 Findings",
+    "kind": "main",
+    "star": true,
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2505.23788"
+   }
+  ]
+ },
+ {
+  "name": "Abhishek Mishra",
+  "group": "alumni",
+  "url": "https://mishra077.github.io/",
+  "now": "",
+  "work": "Video change detection, copyright protection in image generation",
+  "tags": [],
+  "badges": [
+   {
+    "name": "IEEE TIP",
+    "n": 1,
+    "star": false
+   },
+   {
+    "name": "IEEE SPL",
+    "n": 1,
+    "star": false
+   },
+   {
+    "name": "ICCV 2025 Workshop",
+    "n": 1,
+    "star": false
+   }
+  ],
+  "preprints": 0,
+  "papers": [
+   {
+    "title": "3DCD: Scene Independent End-to-End Spatiotemporal Feature Learning Framework for Change Detection in Unseen Videos",
+    "venue": "IEEE TIP",
+    "kind": "main",
+    "star": false,
+    "year": 2021,
+    "url": "https://ieeexplore.ieee.org/document/9263106"
+   },
+   {
+    "title": "3DFR: A Swift 3D Feature Reductionist Framework for Scene Independent Change Detection",
+    "venue": "IEEE SPL",
+    "kind": "main",
+    "star": false,
+    "year": 2019,
+    "url": "https://arxiv.org/abs/1912.11891"
+   },
+   {
+    "title": "Guardians of Generation: Dynamic Inference-Time Copyright Shielding with Adaptive Guidance for AI Image Generation",
+    "venue": "ICCV 2025 Workshop",
+    "kind": "work",
+    "star": false,
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2503.16171"
+   }
+  ]
+ },
+ {
+  "name": "Manya Pandey",
+  "group": "alumni",
+  "url": "",
+  "now": "",
+  "work": "Time series foundation models, NLP for low-resource languages",
+  "tags": [],
+  "badges": [
+   {
+    "name": "ICML 2026 Workshop",
+    "n": 1,
+    "star": false
+   }
+  ],
+  "preprints": 2,
+  "papers": [
+   {
+    "title": "GITCO: Gated Inference-Time Context Optimization in TSFMs",
+    "venue": "ICML 2026 Workshop",
+    "kind": "work",
+    "star": false,
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2606.05332"
+   },
+   {
+    "title": "NagaNLP: Bootstrapping NLP for Low-Resource Nagamese Creole with Human-in-the-Loop Synthetic Data",
+    "venue": "Preprint",
+    "kind": "pre",
+    "star": false,
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2512.12537"
+   },
+   {
+    "title": "Confidence is Not Competence",
+    "venue": "Preprint",
+    "kind": "pre",
+    "star": false,
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2510.24772"
+   }
+  ]
+ },
+ {
+  "name": "Aditya Singh",
+  "group": "alumni",
+  "url": "",
+  "now": "",
+  "work": "Multi-agent systems for financial decisions",
+  "tags": [
+   "₹90,000 university funding for AAAI"
+  ],
+  "badges": [
+   {
+    "name": "AAAI 2026 Workshop",
+    "n": 1,
+    "star": false
+   }
+  ],
+  "preprints": 0,
+  "papers": [
+   {
+    "title": "AGORA-F: An Agentic, Gradient-Orchestrated Multi-agent Architecture for Financial Decision-making",
+    "venue": "AAAI 2026 Workshop",
+    "kind": "work",
+    "star": false,
+    "year": 2026,
+    "url": ""
+   }
+  ]
+ },
+ {
+  "name": "Prasanna Dhungana",
+  "group": "alumni",
+  "url": "https://prasannadhungana.com.np/",
+  "now": "",
+  "work": "Federated unlearning",
+  "tags": [],
+  "badges": [],
+  "preprints": 1,
+  "papers": [
+   {
+    "title": "ConDa: Fast Federated Unlearning with Contribution Dampening",
+    "venue": "Preprint",
+    "kind": "pre",
+    "star": false,
+    "year": 2024,
+    "url": "https://api.semanticscholar.org/CorpusID:273186546"
+   }
+  ]
+ },
+ {
+  "name": "Pushkar Niroula",
+  "group": "alumni",
+  "url": "https://www.linkedin.com/in/pushkar-niroula/",
+  "now": "",
+  "work": "Federated unlearning",
+  "tags": [],
+  "badges": [],
+  "preprints": 1,
+  "papers": [
+   {
+    "title": "ConDa: Fast Federated Unlearning with Contribution Dampening",
+    "venue": "Preprint",
+    "kind": "pre",
+    "star": false,
+    "year": 2024,
+    "url": "https://api.semanticscholar.org/CorpusID:273186546"
+   }
+  ]
+ },
+ {
+  "name": "Romit Chatterjee",
+  "group": "alumni",
+  "url": "",
+  "now": "",
+  "work": "Continual learning and unlearning",
+  "tags": [],
+  "badges": [],
+  "preprints": 1,
+  "papers": [
+   {
+    "title": "A Unified Framework for Continual Learning and Machine Unlearning",
+    "venue": "Preprint",
+    "kind": "pre",
+    "star": false,
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2408.11374"
+   }
+  ]
+ },
+ {
+  "name": "Aayush Bansal",
+  "group": "current",
+  "url": "",
+  "now": "",
+  "work": "",
+  "tags": [],
+  "badges": [],
+  "preprints": 0,
+  "papers": []
+ },
+ {
+  "name": "Sayan Ghosh",
+  "group": "current",
+  "url": "",
+  "now": "",
+  "work": "",
+  "tags": [],
+  "badges": [],
+  "preprints": 0,
+  "papers": []
+ },
+ {
+  "name": "Anindya Pahari",
+  "group": "current",
+  "url": "",
+  "now": "",
+  "work": "",
+  "tags": [],
+  "badges": [],
+  "preprints": 0,
+  "papers": []
+ },
+ {
+  "name": "Shristi Lodha",
+  "group": "current",
+  "url": "",
+  "now": "",
+  "work": "",
+  "tags": [],
+  "badges": [],
+  "preprints": 0,
+  "papers": []
+ },
+ {
+  "name": "Srija Bhattacharjee",
+  "group": "current",
+  "url": "",
+  "now": "",
+  "work": "",
+  "tags": [],
+  "badges": [],
+  "preprints": 0,
+  "papers": []
+ }
+]
