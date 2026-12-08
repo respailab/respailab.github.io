@@ -1,0 +1,142 @@
+---
+layout: null
+permalink: /add-yourself/
+nav: false
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Add yourself to RespAI Lab</title>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--ink:#111a3d;--soft:#55608a;--line:#d8deef;--blue:#2438c9;--bad:#c62f1c;--ok:#0b7a55}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}[hidden]{display:none!important}
+main{max-width:640px;margin:auto;padding:20px 16px 110px}h1{font-size:1.7rem;margin:.3em 0}h2{margin:.2em 0}p{margin:.5em 0}
+.hint{color:var(--soft);font-size:.9rem}
+.bar{display:flex;gap:6px;margin:14px 0}.bar span{flex:1;height:6px;border-radius:9px;background:var(--line)}.bar span.on{background:var(--blue)}
+label.f{display:block;margin:16px 0 0;font-weight:600}label.f .hint{display:block;font-weight:400}
+input[type=text],input[type=url],input[type=search],textarea,select{width:100%;font:inherit;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);margin-top:5px}
+textarea{min-height:76px}
+.seg{display:flex;gap:8px;margin-top:6px;flex-wrap:wrap}.seg label{flex:1;min-width:90px;border:1.5px solid var(--line);background:var(--card);border-radius:10px;padding:10px;text-align:center;cursor:pointer}.seg input{position:absolute;opacity:0}.seg label:has(:checked){border-color:var(--blue);background:var(--blue);color:#fff}.seg label:has(:focus-visible){outline:3px solid #ffc43d}
+button{font:inherit;font-weight:600;cursor:pointer;border-radius:10px;border:1.5px solid var(--blue);background:var(--card);color:var(--blue);padding:11px 18px}button.main{background:var(--blue);color:#fff}
+.box{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px;margin:12px 0}
+.paper{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:.93rem}.paper input{margin-top:4px;width:20px;height:20px;flex:none}
+#list{max-height:340px;overflow:auto}
+.thumbs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.thumbs img{width:84px;height:84px;object-fit:cover;border-radius:10px}
+footer{position:fixed;inset:auto 0 0;background:var(--card);border-top:1px solid var(--line);padding:12px 16px}footer div{max-width:608px;margin:auto;display:flex;justify-content:space-between;gap:10px}
+#err{color:var(--bad);font-weight:600}.ok{color:var(--ok);font-weight:600}
+.card{text-align:center}.card img.me{width:120px;height:120px;border-radius:50%;object-fit:cover}.card ul{text-align:left}
+</style>
+</head>
+<body>
+<main>
+<h1>Add yourself to RespAI Lab</h1>
+<p class="hint">About 5 minutes. Your answers are saved on this phone as you type (photos are not). Nothing is sent until you press the last button.</p>
+<div class="bar" id="bar"></div>
+<form id="form">
+<section class="step">
+<h2>1. You</h2>
+<label class="f">Full name <span class="hint">Spell it as on your papers</span><input type="text" name="name" id="name" autocomplete="name"></label>
+<label class="f">Profile photo <span class="hint">A clear face photo. We crop it to a circle.</span><input type="file" accept="image/*" id="photo"></label><div class="thumbs" id="photoPrev"></div>
+<label class="f">Are you from KIIT?</label><div class="seg"><label><input type="radio" name="kiit" value="Yes">Yes</label><label><input type="radio" name="kiit" value="No">No</label></div>
+<label class="f" id="instWrap" hidden>Your institution<input type="text" name="institution" id="institution"></label>
+<label class="f">Degree, branch and graduation year <span class="hint">Example: B.Tech CSE, 2026</span><input type="text" name="degree" id="degree"></label>
+<label class="f">Are you working with the lab now?</label><div class="seg"><label><input type="radio" name="status" value="Current">Yes, current</label><label><input type="radio" name="status" value="Alumni">No, alumni</label></div>
+<label class="f">When did you join, and leave? <span class="hint">Example: 2023 to 2025, or 2024 to now</span><input type="text" name="years" id="years"></label>
+<label class="f">What are you doing now? <span class="hint">Example: PhD student at ..., engineer at ..., third year B.Tech</span><input type="text" name="now" id="now"></label>
+<label class="f">Google Scholar link <span class="hint">Leave empty if you don't have one yet</span><input type="url" name="scholar" id="scholar" placeholder="https://scholar.google.com/..."></label>
+<label class="f">LinkedIn or personal website<input type="url" name="web" id="web" placeholder="https://..."></label>
+</section>
+
+<section class="step" hidden>
+<h2>2. Your papers with the lab</h2>
+<p class="hint">Tick the ones with your name. We ticked the ones we matched, so please check.</p>
+<input type="search" id="find" placeholder="Search by title or author" aria-label="Search papers">
+<div class="box" id="list"></div>
+<p><strong>Paper missing?</strong> <span class="hint">Add it here. A link is the most useful thing.</span></p>
+<div id="extra"></div><button type="button" id="addPaper">Add a missing paper</button>
+</section>
+
+<section class="step" hidden>
+<h2>3. Conferences and visits</h2>
+<p class="hint">Add one card for each. Skip this if you have none yet.</p>
+<div id="confs"></div><button type="button" id="addConf">Add a conference or visit</button>
+</section>
+
+<section class="step" hidden>
+<h2>4. Your story</h2>
+<p class="hint">Short, honest answers help juniors most. All are optional.</p>
+<label class="f">What did you know about research before joining?<textarea name="before" id="before"></textarea></label>
+<label class="f">What was hard, and how did you get past it?<textarea name="hard" id="hard"></textarea></label>
+<label class="f">What did research change for you?<textarea name="changed" id="changed"></textarea></label>
+<label class="f">One line of advice for a junior<textarea name="advice" id="advice"></textarea></label>
+<label class="f">Achievements <span class="hint">Admissions, awards, internships, talks. One per line.</span><textarea name="achievements" id="achievements"></textarea></label>
+</section>
+
+<section class="step" hidden>
+<h2>5. Check and send</h2>
+<div class="box card" id="preview"></div>
+<label class="paper"><input type="checkbox" id="consent"><span>The lab may show these details and photos on its public website, and other people in my photos are happy to appear.</span></label>
+<p><button type="button" class="main" id="send">Create my file and share it</button></p>
+<p id="done" class="ok" aria-live="polite"></p>
+<p class="hint">Send the file to Dr. Mandal as a direct message, not to the group, because it holds your photos and answers.</p>
+</section>
+</form>
+<p id="err" aria-live="assertive"></p>
+</main>
+<footer><div><button type="button" id="back">Back</button><button type="button" class="main" id="next">Next</button></div></footer>
+<script>
+const PAPERS=[{"title": "OrgAccess: A Benchmark for Role Based Access Control in Organization Scale LLMs", "authors": ["Debdeep Sanyal", "Umakanta Maharana", "Yash Sinha", "Hong Ming Tan", "Shirish Karande", "Mohan Kankanhalli", "Murari Mandal"], "venue": "Preprint 2025"}, {"title": "Investigating Pedagogical Teacher and Student LLM Agents: Genetic Adaptation Meets Retrieval Augmented Generation Across Learning Style", "authors": ["Debdeep Sanyal", "Agniva Maiti", "Umakanta Maharana", "Dhruv Kumar", "Ankur Mali", "C. Lee Giles", "Murari Mandal"], "venue": "EMNLP 2025"}, {"title": "Nine Ways to Break Copyright Law and Why Our LLM Won't: A Fair Use Aligned Generation Framework", "authors": ["Aakash Sen Sharma", "Debdeep Sanyal", "Priyansh Srivastava", "Sundar Atreya H.", "Shirish Karande", "Mohan Kankanhalli", "Murari Mandal"], "venue": "Findings of EMNLP 2025"}, {"title": "Guardians of Generation: Dynamic Inference-Time Copyright Shielding with Adaptive Guidance for AI Image Generation", "authors": ["Soham Roy", "Abhishek Mishra", "Shirish Karande", "Murari Mandal"], "venue": "ICCV 2025 Workshop (U&ME)"}, {"title": "Right Prediction, Wrong Reasoning: Uncovering LLM Misalignment in RA Disease Diagnosis", "authors": ["Umakanta Maharana", "Sarthak Verma", "Avarna Agarwal", "Prakashini Mruthyunjaya", "Dwarikanath Mahapatra", "Sakir Ahmed", "Murari Mandal"], "venue": "Preprint 2025"}, {"title": "ALU: Agentic LLM Unlearning", "authors": ["Debdeep Sanyal", "Murari Mandal"], "venue": "COLM 2025"}, {"title": "ConDa: Fast Federated Unlearning with Contribution Dampening", "authors": ["Vikram S Chundawat", "Pushkar Niroula", "Prasanna Dhungana", "Stefan Schoepf", "Murari Mandal", "Alexandra Brintrup"], "venue": "Preprint 2024"}, {"title": "UnStar: Unlearning with Self-Taught Anti-Sample Reasoning for LLMs", "authors": ["Yash Sinha", "Murari Mandal", "Mohan S. Kankanhalli"], "venue": "TMLR 2025"}, {"title": "Fast yet effective machine unlearning", "authors": ["Ayush K Tarun", "Vikram S Chundawat", "Murari Mandal", "Mohan Kankanhalli"], "venue": "IEEE TNNLS"}, {"title": "Zero-Shot Machine Unlearning", "authors": ["Vikram S. Chundawat", "Ayush K. Tarun", "Murari Mandal", "Mohan Kankanhalli"], "venue": "IEEE TIFS"}, {"title": "Deep Regression Unlearning", "authors": ["Ayush Kumar Tarun", "Vikram Singh Chundawat", "Murari Mandal", "Mohan Kankanhalli"], "venue": "ICML 2023"}, {"title": "EcoVal: An Efficient Data Valuation Framework for Machine Learning", "authors": ["Ayush K Tarun", "Vikram S Chundawat", "Murari Mandal", "Hong Ming Tan", "Bowei Chen", "Mohan Kankanhalli"], "venue": "KDD 2024"}, {"title": "Multi-Modal Recommendation Unlearning for Legal, Licensing, and Modality Constraints", "authors": ["Yash Sinha", "Murari Mandal", "Mohan Kankanhalli"], "venue": "AAAI 2025"}, {"title": "Distill to Delete: Unlearning in Graph Networks with Knowledge Distillation", "authors": ["Yash Sinha", "Murari Mandal", "Mohan Kankanhalli"], "venue": "IEEE TNNLS"}, {"title": "Can Bad Teaching Induce Forgetting? Unlearning in Deep Networks Using an Incompetent Teacher", "authors": ["Vikram S Chundawat", "Ayush K Tarun", "Murari Mandal", "Mohan Kankanhalli"], "venue": "AAAI 2023"}, {"title": "A universal metric for robust evaluation of synthetic tabular data", "authors": ["Vikram S Chundawat", "Ayush K Tarun", "Murari Mandal", "Mukund Lahoti", "Pratik Narang"], "venue": "IEEE TAI"}, {"title": "Unlearning or Concealment? A Critical Analysis and Evaluation Metrics for Unlearning in Diffusion Models", "authors": ["Aakash Sen Sharma", "Niladri Sarkar", "Vikram Chundawat", "Ankur A Mali", "Murari Mandal"], "venue": "Preprint 2024"}, {"title": "A Unified Framework for Continual Learning and Machine Unlearning", "authors": ["Romit Chatterjee", "Vikram Chundawat", "Ayush Tarun", "Ankur Mali", "Murari Mandal"], "venue": "Preprint 2024"}, {"title": "The BatchNorm Illusion: Diagnosing Normalization Artifacts in Machine Unlearning Evaluation", "authors": ["Aaryaman Kalani", "Murari Mandal", "Dhruv Kumar", "Mohan Kankanhalli", "Yash Sinha"], "venue": "NeurIPS 2026"}, {"title": "The Realignment Problem: When Right Becomes Wrong in LLMs", "authors": ["Aakash Sen Sharma", "Debdeep Sanyal", "Vivek Srivastava", "Shirish Karande", "Murari Mandal"], "venue": "ICML 2026"}, {"title": "Helpful to a Fault: Measuring Illicit Assistance in Multi-Turn, Multilingual LLM Agents", "authors": ["Nivya Talokar", "Ayush K Tarun", "Murari Mandal", "Maksym Andriushchenko", "Antoine Bosselut"], "venue": "ICML 2026"}, {"title": "AntiDote: Bi-level Adversarial Training for Tamper-Resistant LLMs", "authors": ["Debdeep Sanyal", "Manodeep Ray", "Murari Mandal"], "venue": "AAAI 2026"}, {"title": "Forgetting is Competition: Rethinking Unlearning as Representation Interference in Diffusion Models", "authors": ["Ashutosh Ranjan", "Vivek Srivastava", "Shirish Karande", "Murari Mandal"], "venue": "ICLR 2026 Workshop (Trustworthy AI)"}, {"title": "ReviewEval: An Evaluation Framework for AI-Generated Reviews", "authors": ["Chavvi Kirtani", "Madhav Krishan Garg", "Tejash Prasad", "Tanmay Singhal", "Murari Mandal", "Dhruv Kumar"], "venue": "EMNLP 2025"}];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const steps=$$('.step');let step=0,photo=null,confs=[],extra=[],ticked={},saved={};
+try{saved=JSON.parse(localStorage.getItem('respai-intake')||'{}')}catch(e){}
+const val=n=>{const r=$$(`[name="${n}"]`);if(!r.length)return'';return r[0].type==='radio'?(r.find(x=>x.checked)||{}).value||'':r[0].value.trim()};
+const FIELDS=['name','kiit','institution','degree','status','years','now','scholar','web','before','hard','changed','advice','achievements'];
+function save(){try{localStorage.setItem('respai-intake',JSON.stringify({f:Object.fromEntries(FIELDS.map(k=>[k,val(k)])),ticked,extra,confs:confs.map(({photos,...c})=>c)}))}catch(e){}}
+if(saved.f)for(const[k,v]of Object.entries(saved.f))$$(`[name="${k}"]`).forEach(x=>x.type==='radio'?x.checked=x.value===v:x.value=v);
+ticked=saved.ticked||{};extra=saved.extra||[];confs=(saved.confs||[]).map(c=>({...c,photos:[]}));
+
+/* shrink photos on the phone so the file stays small */
+function shrink(file,max){return new Promise((ok,no)=>{const u=URL.createObjectURL(file),i=new Image();i.onload=()=>{const k=Math.min(1,max/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=i.width*k;c.height=i.height*k;c.getContext('2d').drawImage(i,0,0,c.width,c.height);URL.revokeObjectURL(u);ok(c.toDataURL('image/jpeg',.82))};i.onerror=()=>{URL.revokeObjectURL(u);no()};i.src=u})}
+const BADPHOTO='That photo format could not be read. Please choose a JPG or PNG.';
+$('#photo').onchange=async e=>{if(!e.target.files[0])return;try{photo=await shrink(e.target.files[0],700);$('#photoPrev').innerHTML=`<img src="${photo}" alt="Your photo">`;$('#err').textContent=''}catch(x){$('#err').textContent=BADPHOTO}};
+
+function papers(){const q=$('#find').value.toLowerCase(),me=val('name').toLowerCase().split(/\s+/).filter(x=>x.length>1);
+  const rows=PAPERS.map((p,i)=>{const mine=me.length>1&&p.authors.some(a=>{const w=a.toLowerCase().split(/\s+/);return w[0]===me[0]&&w[w.length-1]===me[me.length-1]});const on=ticked[p.title]??mine;if(on)ticked[p.title]=true;return{p,i,on,mine}})
+  .filter(r=>(r.p.title+r.p.authors.join()).toLowerCase().includes(q)).sort((a,b)=>b.mine-a.mine);
+  $('#list').innerHTML=rows.map(r=>`<label class="paper"><input type="checkbox" data-i="${r.i}" ${r.on?'checked':''}><span>${esc(r.p.title)}<br><span class="hint">${esc(r.p.venue||'')}</span></span></label>`).join('')||'<p>No match. Add it below.</p>'}
+$('#find').oninput=papers;$('#list').onchange=e=>{ticked[PAPERS[e.target.dataset.i].title]=e.target.checked;save()};
+
+const field=(arr,i,k,label,ph)=>`<label class="f">${label}<input type="text" data-a="${arr}" data-i="${i}" data-k="${k}" value="${esc((arr==='extra'?extra:confs)[i][k]||'')}" placeholder="${ph}"></label>`;
+const select=(arr,i,k,label,opts)=>`<label class="f">${label}<select data-a="${arr}" data-i="${i}" data-k="${k}"><option value="">Choose</option>${opts.map(o=>`<option ${(arr==='extra'?extra:confs)[i][k]===o?'selected':''}>${o}</option>`).join('')}</select></label>`;
+function drawExtra(){$('#extra').innerHTML=extra.map((_,i)=>`<div class="box">${field('extra',i,'link','Paper link','arXiv or publisher link')}${field('extra',i,'title','Title','')}${field('extra',i,'venue','Where and when','Example: ACL 2026')}${select('extra',i,'track','Kind',['Main conference','Findings','Workshop','Journal','Preprint','Under review (will not be shown)'])}<p><button type="button" data-del="extra" data-i="${i}">Remove</button></p></div>`).join('')}
+function drawConfs(){$('#confs').innerHTML=confs.map((c,i)=>`<div class="box">${field('confs',i,'name','Conference or visit','Example: ICML 2025')}${field('confs',i,'place','City and country','')}${select('confs',i,'mode','How did you attend?',['In person','Online'])}${field('confs',i,'presented','What did you present?','Paper or poster title')}<label class="f">Photos <span class="hint">Up to 5</span><input type="file" accept="image/*" multiple data-ph="${i}"></label><div class="thumbs">${c.photos.map(s=>`<img src="${s}" alt="">`).join('')}</div>${field('confs',i,'caption','Who is in the photos?','Example: me with my poster')}<p><button type="button" data-del="confs" data-i="${i}">Remove</button></p></div>`).join('')}
+$('#addPaper').onclick=()=>{extra.push({});drawExtra()};$('#addConf').onclick=()=>{confs.push({photos:[]});drawConfs()};
+$('#form').addEventListener('input',e=>{const d=e.target.dataset;if(d.a)(d.a==='extra'?extra:confs)[d.i][d.k]=e.target.value;$('#instWrap').hidden=val('kiit')!=='No';save()});
+$('#form').addEventListener('change',async e=>{const i=e.target.dataset.ph;if(i===undefined)return;try{confs[i].photos=await Promise.all([...e.target.files].slice(0,5).map(f=>shrink(f,1400)));drawConfs();$('#err').textContent=''}catch(x){$('#err').textContent=BADPHOTO}});
+$('#form').addEventListener('click',e=>{const d=e.target.dataset;if(!d.del)return;(d.del==='extra'?extra:confs).splice(d.i,1);d.del==='extra'?drawExtra():drawConfs();save()});
+$('#form').onsubmit=e=>e.preventDefault();
+
+const chosen=()=>PAPERS.filter(p=>ticked[p.title]);
+function preview(){$('#preview').innerHTML=`${photo?`<img class="me" src="${photo}" alt="">`:'<p class="hint">No photo yet</p>'}<h2>${esc(val('name'))}</h2><p>${esc(val('now'))}</p><p class="hint">${esc(val('degree'))}, ${esc(val('years'))}</p><ul>${chosen().map(p=>`<li>${esc(p.title)}</li>`).join('')}${extra.filter(x=>x.title||x.link).map(x=>`<li>${esc(x.title||x.link)}</li>`).join('')}</ul><p class="hint">${confs.length} conference or visit card(s), ${confs.reduce((n,c)=>n+c.photos.length,0)} photo(s)</p>`}
+function show(n){step=n;steps.forEach((s,i)=>s.hidden=i!==n);$('#bar').innerHTML=steps.map((_,i)=>`<span class="${i<=n?'on':''}"></span>`).join('');$('#back').hidden=n===0;$('#next').hidden=n===steps.length-1;$('#err').textContent='';if(n===1)papers();if(n===4)preview();scrollTo(0,0)}
+$('#next').onclick=()=>{if(step===0){const miss=[['name','your name'],['kiit','whether you are from KIIT'],['degree','your degree'],['status','whether you are current or alumni']].filter(([k])=>!val(k)).map(x=>x[1]);if(miss.length){$('#err').textContent='Please add '+miss.join(', ')+'.';return}}save();show(step+1)};
+$('#back').onclick=()=>show(step-1);
+
+$('#send').onclick=async()=>{
+  if(!$('#consent').checked){$('#err').textContent='Please tick the permission box first.';return}
+  const data={format:'respai-intake-1',...Object.fromEntries(FIELDS.map(k=>[k,val(k)])),consent:true,papers:chosen().map(p=>p.title),newPapers:extra,conferences:confs,photo};
+  const name='respai_'+(val('name').replace(/[^A-Za-z0-9]+/g,'_')||'me')+'.txt';
+  const file=new File([JSON.stringify(data)],name,{type:'text/plain'});
+  if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file]});$('#done').textContent='Shared. Thank you!';return}catch(x){if(x.name==='AbortError')return}}
+  const a=document.createElement('a');a.href=URL.createObjectURL(file);a.download=name;a.click();
+  $('#done').textContent=`Saved ${name} to your downloads. Now send it to Dr. Mandal.`;
+};
+drawExtra();drawConfs();$('#instWrap').hidden=val('kiit')!=='No';show(0);
+</script>
+</body>
+</html>
