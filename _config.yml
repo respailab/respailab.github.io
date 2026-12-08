@@ -325,8 +325,8 @@ display_categories: ["blockquotes"] # these categories will be displayed on the 
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Mandal]
+  first_name: [Murari, M.]
 
   style: apa
   locale: en
@@ -357,6 +357,7 @@ enable_publication_badges:
 # Filter out certain bibtex entry keywords used internally from the bib output
 filtered_bibtex_keywords:
   [
+    kind,
     abbr,
     abstract,
     altmetric,
